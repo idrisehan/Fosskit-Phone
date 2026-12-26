@@ -1,0 +1,5 @@
+Initial release of Fosskit Phone:
+- Pure-black OLED, Dark, and Light themes with 6 accent palettes
+- T9 smart dialpad, call grouping, and instant search
+- Dual-SIM support, call waiting, and conference call merging
+- Local JSON call history backup and restore
